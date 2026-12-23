@@ -1,0 +1,11 @@
+{
+  "item.snowsim.snow_shovel": "Снежная лопата (1×1)",
+  "item.snowsim.big_shovel": "Большая лопата (3×3)",
+  "item.snowsim.mega_shovel": "Мега-лопата (5×5)",
+  "item.snowsim.titan_shovel": "Титан-лопата (7×7)",
+  "item.snowsim.abyss_shovel": "Бездна-лопата (9×9)",
+  "item.snowsim.snow_dynamite": "Снежный динамит",
+  "item.snowsim.flamethrower": "Ледяной огнемёт",
+  "key.snowsim.upgrades": "Открыть меню улучшений (U)",
+  "category.snowsim.main": "Snow Simulator"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "snowsim",
+  "version": "${version}",
+  "name": "Snow Simulator Festive",
+  "description": "Holiday Snow Simulator mod for Fabric 1.21.1",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.snowsim.SnowSimMod"
+    ],
+    "client": [
+      "com.example.snowsim.SnowSimClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "fabric-api": "*"
+  }
+}
